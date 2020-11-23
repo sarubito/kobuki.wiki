@@ -4,17 +4,23 @@
 ## kobukiで使用できるkeyopの動かし方
 `roslaunch kobuki_keyop keyop.launch`
 
+## ROSのインストール
+
+`sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'`
+
 ## ROSについてのメモ
+[ROSの基本的な概念](https://kazuyamashi.github.io/ros_lecture/ros_overview.html)
 * プログラムに記載されているnav_msg.msgはこのメッセージ型を使ってトピック通信をするということ
 * 例えばnav_msg.srvはこのサービス型を使ってサービス通信をするということ
 ## ROSの基本的な開発
 [ROSの基本的な開発](https://kazuyamashi.github.io/ros_lecture/ros_study.html)
 ### ROSのワークスペースを作成する方法
 ROSに関するツールを使うためのディレクトリを作成する
+[mkdirコマンドのオプションについて](https://linuxfan.info/mkdir)
 ```
 mkdir -p ros_ws/src
 cd ros_ws
-source /opt/ros/indigo/setup.bash
+source /opt/ros/kinetic(ROSのバージョンに合わせる)/setup.bash
 ```
 ### ROSの解析方法
 1. どのようなトピックが使われているかを見る
