@@ -1,7 +1,8 @@
-# kobuki
-## kobukiドライバの動かし方
+# ROS勉強録
+## kobuki
+### kobukiドライバの動かし方
 `roslaunch kobuki_node minimal.launch`
-## kobukiで使用できるkeyopの動かし方
+### kobukiで使用できるkeyopの動かし方
 `roslaunch kobuki_keyop keyop.launch`
 
 ## ROSのインストール
@@ -44,6 +45,7 @@ rosdep update
 [ROSの基本的な概念](https://kazuyamashi.github.io/ros_lecture/ros_overview.html)
 * プログラムに記載されているnav_msg.msgはこのメッセージ型を使ってトピック通信をするということ
 * 例えばnav_msg.srvはこのサービス型を使ってサービス通信をするということ
+* nav_msg.msgは/opt/ros以下ディレクトリの構造
 ## ROSの基本的な開発
 [ROSの基本的な開発](https://kazuyamashi.github.io/ros_lecture/ros_study.html)
 ### ROSのワークスペースを作成する方法
