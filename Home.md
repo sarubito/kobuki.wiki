@@ -1,6 +1,8 @@
 # kobuki
 ## kobukiドライバの動かし方
 `roslaunch kobuki_node minimal.launch`
+## kobukiで使用できるkeyopの動かし方
+`roslaunch kobuki_keyop keyop.launch`
 
 ## ROSについてのメモ
 * プログラムに記載されているnav_msg.msgはこのメッセージ型を使ってトピック通信をするということ
@@ -9,9 +11,11 @@
 [ROSの基本的な開発](https://kazuyamashi.github.io/ros_lecture/ros_study.html)
 ### ROSのワークスペースを作成する方法
 ROSに関するツールを使うためのディレクトリを作成する
-`mkdir -p ros_ws/src
+```
+mkdir -p ros_ws/src
 cd ros_ws
-source /opt/ros/indigo/setup.bash`
+source /opt/ros/indigo/setup.bash
+```
 ### ROSの解析方法
 1. どのようなトピックが使われているかを見る
 `rostopic list`
