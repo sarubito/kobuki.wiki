@@ -1,2 +1,2 @@
 #Xion Use
-[Xion how to use](https://bnd-tc.github.io/ros_mobile_robot_rsj_tutorial/ros_xtion.html)
+[Xion how to use](https://robot.isc.chubu.ac.jp/?p=489)
