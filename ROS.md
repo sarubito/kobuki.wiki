@@ -46,6 +46,7 @@ rosdep update
 * プログラムに記載されているnav_msg.msgはこのメッセージ型を使ってトピック通信をするということ
 * 例えばnav_msg.srvはこのサービス型を使ってサービス通信をするということ
 * nav_msg.msgは/opt/ros以下ディレクトリの構造
+* := はROSコマンドの代入文
 ## ROSの基本的な開発
 [ROSの基本的な開発](https://kazuyamashi.github.io/ros_lecture/ros_study.html)
 ### ROSのワークスペースを作成する方法
